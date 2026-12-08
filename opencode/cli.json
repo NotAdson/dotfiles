@@ -5,7 +5,7 @@
     "mode": "dark"
   },
   "plugins": [
-    "oh-my-opencode-slim@3.0.7"
+    "oh-my-opencode-slim@3.0.9"
   ],
   "diffs": {
     "wrap": "word"
