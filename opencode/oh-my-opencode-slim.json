@@ -11,7 +11,7 @@
       "ai-index": {
         "Florzinha": {
           "model": [
-            "nvidia/moonshotai/kimi-k3.1-pro",
+            "opencode-go/muse-ember-1.1-free",
             "opencode-go/kimi-k3.1-pro",
             "openai/gpt-6-luna"
           ]
@@ -26,7 +26,7 @@
         "Docinho": {
           "model": [
             "nvidia/z-ai/glm-5.3-flash",
-            "opencode-go/glm-5.3-flash",
+            "opencode-go/step-5",
             "openai/gpt-6-luna"
           ]
         }
@@ -50,7 +50,7 @@
       "orchestrator": {
         "model": [
           { "id": "opencode/deepseek-v4.1-flash-free", "variant": "high" },
-          { "id": "opencode-go/muse-spark-1.3-contributor", "variant": "high" },
+          { "id": "opencode-go/muse-ember-1.1-free", "variant": "high" },
           { "id": "opencode-go/deepseek-v4.1-flash", "variant": "high" },
           { "id": "nvidia/moonshotai/kimi-k3.1-pro", "variant": "high" },
           { "id": "openai/gpt-6-luna", "variant": "high" }
@@ -66,8 +66,9 @@
       "oracle": {
         "model": [
           { "id": "nvidia/moonshotai/kimi-k3.1-pro", "variant": "max" },
-          { "id": "opencode-go/kimi-k3.1-pro", "variant": "max" },
+          { "id": "opencode-go/muse-ember-1.1-free", "variant": "max" },
           { "id": "opencode-go/minimax-m4", "variant": "max" },
+          { "id": "opencode-go/kimi-k3.1-pro", "variant": "max" },
           { "id": "openai/gpt-6-luna", "variant": "max" }
         ],
         "skills": [
@@ -77,8 +78,9 @@
       },
       "arbiter": {
         "model": [
-          { "id": "opencode-go/minimax-m4", "variant": "max" },
           { "id": "nvidia/moonshotai/kimi-k3.1-pro", "variant": "max" },
+          { "id": "opencode-go/muse-ember-1.1-free", "variant": "max" },
+          { "id": "opencode-go/minimax-m4", "variant": "max" },
           { "id": "opencode-go/kimi-k3.1-pro", "variant": "max" },
           { "id": "openai/gpt-6-luna", "variant": "max" }
         ],
@@ -98,7 +100,7 @@
       "librarian": {
         "model": [
           "opencode/deepseek-v4.1-flash-free",
-          "opencode-go/deepseek-v4.1-flash",
+          "opencode-go/muse-ember-1.1-free",
           "nvidia/moonshotai/kimi-k3.1-pro",
           "opencode-go/claude-haiku-5-5",
           "openai/gpt-6-luna"
@@ -113,7 +115,7 @@
       "explorer": {
         "model": [
           "opencode/deepseek-v4.1-flash-free",
-          "opencode-go/deepseek-v4.1-flash",
+          "opencode-go/muse-ember-1.1-free",
           "opencode-go/hy4-flash",
           "nvidia/minimaxai/minimax-m3.1-flash",
           "openai/gpt-6-luna"
@@ -134,9 +136,9 @@
       "fixer": {
         "model": [
           { "id": "opencode/deepseek-v4.1-flash-free", "variant": "high" },
-          { "id": "opencode-go/deepseek-v4.1-flash", "variant": "high" },
+          { "id": "opencode-go/muse-ember-1.1-free", "variant": "high" },
           { "id": "opencode-go/minimax-m4", "variant": "high" },
-          { "id": "nvidia/minimaxai/minimax-m3.1-flash", "variant": "thinking" },
+          { "id": "nvidia/minimaxai/minimax-m3.1-flash", "variant": "high" },
           { "id": "openai/gpt-6-luna", "variant": "high" }
         ],
         "skills": [],
@@ -147,7 +149,7 @@
           { "id": "opencode/deepseek-v4.1-flash-free", "variant": "high" },
           { "id": "opencode-go/deepseek-v4.1-flash", "variant": "high" },
           { "id": "opencode-go/minimax-m4", "variant": "high" },
-          { "id": "nvidia/minimaxai/minimax-m3.1-flash", "variant": "thinking" },
+          { "id": "nvidia/minimaxai/minimax-m3.1-flash", "variant": "high" },
           { "id": "openai/gpt-6-luna", "variant": "high" }
         ],
         "skills": [],
