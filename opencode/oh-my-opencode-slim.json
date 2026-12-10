@@ -65,8 +65,8 @@
       },
       "oracle": {
         "model": [
-          { "id": "nvidia/moonshotai/kimi-k3.1-pro", "variant": "max" },
           { "id": "opencode-go/muse-ember-1.1-free", "variant": "max" },
+          { "id": "nvidia/moonshotai/kimi-k3.1-pro", "variant": "max" },
           { "id": "opencode-go/minimax-m4", "variant": "max" },
           { "id": "opencode-go/kimi-k3.1-pro", "variant": "max" },
           { "id": "openai/gpt-6-luna", "variant": "max" }
